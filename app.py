@@ -172,4 +172,4 @@ df_rec = load(f"""
     LIMIT 10
 """)
 
-st.dataframe(df, width="stretch")
+st.dataframe(df_rec, width="stretch")
